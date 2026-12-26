@@ -1,0 +1,16 @@
+# No AI training, please. Search engines, and assistants that open a page for a person's question, are welcome.
+# Crawlers only read this file at the root of a domain. The README says what to do on GitHub Pages.
+
+User-agent: __usage_ai-training
+Disallow: /
+
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: GPTBot
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: *
+Allow: /
